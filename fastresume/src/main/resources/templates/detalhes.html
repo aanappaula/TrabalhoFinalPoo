@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+
+    <title>Detalhes</title>
+</head>
+<script th:src="@{/js/scripts.js}"></script>
+<body>
+
+<h2>Detalhes do Resumo</h2>
+
+<p><strong>Texto Original:</strong></p>
+<pre th:text="${resumo.textoOriginal}"></pre>
+
+<p><strong>Resumo Gerado:</strong></p>
+<pre th:text="${resumo.resumoGerado}"></pre>
+
+<br>
+<a href="/historico">Voltar</a>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+
+    <title>Histórico</title>
+</head>
+<script th:src="@{/js/scripts.js}"></script>
+<body>
+
+<h2>Histórico de Resumos</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Criado em</th>
+        <th>Ações</th>
+    </tr>
+
+    <tr th:each="r : ${resumos}">
+        <td th:text="${r.id}"></td>
+        <td th:text="${r.criadoEm}"></td>
+        <td>
+            <a th:href="@{'/detalhes/' + ${r.id}}">Ver</a> |
+            <a th:href="@{'/deletar/' + ${r.id}}">Excluir</a>
+        </td>
+    </tr>
+</table>
+
+<br>
+<a href="/">Voltar</a>
+
+</body>
+</html>

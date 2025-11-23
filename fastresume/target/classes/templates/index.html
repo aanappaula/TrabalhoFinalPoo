@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+
+    <title>Gerar Resumo IA</title>
+</head>
+<script th:src="@{/js/scripts.js}"></script>
+<body>
+<h2>Gerar Resumo Inteligente</h2>
+
+<form method="post" action="/gerar">
+    <textarea name="texto" rows="12" cols="80" placeholder="Cole o texto aqui..."></textarea>
+    <br><br>
+    <button type="submit">Gerar Resumo</button>
+</form>
+
+<br>
+<a href="/historico">Ver Histórico</a>
+</body>
+</html>

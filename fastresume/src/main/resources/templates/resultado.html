@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+
+    <title>Resultado IA</title>
+</head>
+<script th:src="@{/js/scripts.js}"></script>
+
+<body>
+<h2>Resultado Gerado pela IA</h2>
+
+<h3>Resumo:</h3>
+<pre th:text="${resultadoIA}"></pre>
+
+<form method="post" action="/salvar">
+
+    <input type="hidden" name="textoOriginal" th:value="${textoOriginal}">
+
+    <input type="hidden" name="resumoGerado" th:value="${resultadoIA}">
+
+    <button type="submit">Salvar no Histórico</button>
+</form>
+
+<br>
+<a href="/">Voltar</a>
+</body>
+</html>
